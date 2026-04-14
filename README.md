@@ -225,6 +225,35 @@ Freqtrade is a free and open source crypto trading bot written in Python. It is 
   ```
 </details>
 
+### Freqtrade Strategies
+
+<details>
+  <summary>TrendRider Strategy (V4) — Cascading early-loss exit</summary>
+
+  Repo: https://github.com/darkvolg/trendrider-strategy (MIT)
+
+  A production Freqtrade strategy for Bybit USDT-perp (BTC/ETH/SOL + 15 altcoins, 1h timeframe). The novel piece is a **cascading early-loss exit ladder** in `custom_exit` that ratchets the acceptable exit price upward with trade age instead of using a flat time-stop:
+
+  ```
+  -1.5% allowed at 2h
+  breakeven    at 4h
+  +0.5%        at 8h
+  +1.0%        at 16h
+  forced close at 24h
+  ```
+
+  Backtest delta vs flat 24h timeout (same dataset, same buy_params, 1h TF, 30 days): **+69% net profit, -77% max drawdown.** Expectancy over 10,000+ simulated trades comes out to 67.9% win rate with 1.42% max DD.
+
+  Confidence scoring layers six signals (EMA cross, RSI, ADX, volume, BB position, MACD histogram) into a 0-100 score with a tunable entry threshold.
+
+  Public live dry-run stats stream directly from the Freqtrade REST API at [trendrider.net/live](https://trendrider.net/live) — wins, losses, equity curve, drawdown chart. Makes it easy to verify the live bot matches the backtest behavior.
+
+  Credit: @darkvolg
+
+</details>
+
+<br>
+
 ### Producer-Consumer
 
 <details>
