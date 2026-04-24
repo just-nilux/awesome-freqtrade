@@ -269,4 +269,6 @@ Freqtrade is a free and open source crypto trading bot written in Python. It is 
   
 </details>
 
+## AI Trading Bots
 
+- [DeepAlpha](https://github.com/stefanoviana/deepalpha) - AI crypto trading bot with 70.9% walk-forward validated accuracy. XGBoost + LightGBM ensemble with 72 features. MIT license.
