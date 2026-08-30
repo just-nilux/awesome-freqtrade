@@ -256,6 +256,15 @@ Freqtrade is a free and open source crypto trading bot written in Python. It is 
   
 </details>
 
+<details>
+  <summary>GMAQ Evidence Pack</summary>
+
+  [GMAQ Evidence Pack](https://github.com/jojo232386/gmaq-evidence-pack) — Offline, privacy-first review of native Freqtrade backtest and lookahead artifacts.
+  <br>
+  Credit: @github/jojo232386
+
+</details>
+
 ## FreqAI
 
 ### FreqAI Tools
@@ -268,5 +277,4 @@ Freqtrade is a free and open source crypto trading bot written in Python. It is 
   Credit: @github/mrzdev
   
 </details>
-
 
