@@ -30,6 +30,7 @@ Freqtrade is a free and open source crypto trading bot written in Python. It is 
     - [Strategies](#freqtrade-strategies)
     - [Producer-Consumer](#producer-consumer)
     - [Backtest / HyperOpt](#freqtrade-backtest-hyperopt)
+    - [WebUI & Dashboards](#webui--dashboards)
 - [FreqAI](#freqai)
     - [Helper / Tools](#freqai-tools)
     - [Reinforcement Learning](#freqai-reinforcement-learning)
@@ -253,6 +254,19 @@ Freqtrade is a free and open source crypto trading bot written in Python. It is 
   [Freqtrade Analysis Notebook](https://github.com/froggleston/freqtrade_analysis_notebook)
   <br>
   Credit: @github/froggleston
+  
+</details>
+
+### WebUI & Dashboards
+
+<details>
+  <summary>NeoFreq - Trade Republic style mobile dashboard & PWA</summary>
+  
+  [NeoFreq](https://github.com/jonashuberts/neofreq) - Minimalist, mobile-friendly Trade Republic style web dashboard and PWA for monitoring Freqtrade bots.
+  <br>
+  Live Demo: [https://jonashuberts.github.io/neofreq/](https://jonashuberts.github.io/neofreq/)
+  <br>
+  Credit: @github/jonashuberts
   
 </details>
 
