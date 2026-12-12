@@ -256,6 +256,15 @@ Freqtrade is a free and open source crypto trading bot written in Python. It is 
   
 </details>
 
+<details>
+  <summary>Strategy Lab: open-source strategies run forward on paper money</summary>
+  
+  [TradingAgentStack Strategy Lab](https://tradingagentstack.com/algo-strategies/) runs open-source Freqtrade strategies forward on live Binance spot prices, $1,000 of paper money each (20 pairs, fees included). Each file is frozen and its SHA-256 published, a labelled 45-day backtest is kept apart from the live record, and losers stay on the board. Runner code: [intoApex/tas-workers](https://github.com/intoApex/tas-workers/tree/main/strategy-lab)
+  <br>
+  Credit: @github/intoApex
+  
+</details>
+
 ## FreqAI
 
 ### FreqAI Tools
